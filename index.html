@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carlos Pérez Real — Portfolio</title>
+<meta name="description" content="Portfolio de Carlos Pérez Real — Full Stack Developer y desarrollador de videojuegos">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://carlosp2329.github.io/Portfolio/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src https://www.youtube.com; connect-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carlosp2329.github.io/Portfolio/">
+<meta property="og:title" content="Carlos Pérez Real — Portfolio">
+<meta property="og:description" content="Full Stack Developer y desarrollador de videojuegos. Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles (UV).">
+<meta property="og:image" content="assets/favicon.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Carlos Pérez Real — Portfolio">
+<meta name="twitter:description" content="Full Stack Developer y desarrollador de videojuegos.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#home" class="skip-link">Saltar al contenido</a>
+
+<div class="noise"></div>
+
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">C<span class="accent">.</span></a>
+    <button class="cmdk-trigger" id="cmdkTrigger" aria-label="Abrir paleta de comandos (Ctrl+K)">
+      <span>Buscar</span><kbd>Ctrl K</kbd>
+    </button>
+    <nav class="nav-links">
+      <a href="#about">Sobre mí</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Proyectos</a>
+      <a href="#experience">Experiencia</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+    <a href="#contact" class="btn btn-small nav-cta">Contáctame</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="reveal eyebrow">Hola, soy</p>
+        <h1 class="reveal hero-title">Carlos Pérez Real<span class="accent">.</span></h1>
+        <h2 class="reveal hero-subtitle">Full Stack Developer &amp; Desarrollador de Videojuegos</h2>
+        <p class="reveal hero-text">
+          Full Stack Developer con Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles
+          (Universitat de València) y Grado en Diseño y Desarrollo de Videojuegos y Experiencias Interactivas.
+          Experiencia en desarrollo de aplicaciones web y móviles, lógica de backend y gestión de datos, así
+          como en desarrollo de videojuegos y experiencias interactivas 3D con Unity. Competencias sólidas en
+          HTML, CSS, JavaScript, TypeScript, Java, SQL, bases de datos relacionales y no relacionales,
+          contenedores Docker y Kubernetes, integración continua (CI/CD), testing, control de versiones con
+          Git, y metodologías ágiles de trabajo en equipo.
+        </p>
+        <div class="reveal hero-actions">
+          <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+          <a href="#contact" class="btn btn-ghost">Hablemos</a>
+          <a href="assets/cv/CV_Carlos_Perez_Real.pdf" class="btn btn-ghost" download>Descargar CV ↓</a>
+        </div>
+        <div class="reveal hero-socials">
+          <a href="https://github.com/carlosp2329" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/carlos-pérez-real-8ba549164" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:carlosp2329@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="term-dot term-dot-red"></span>
+            <span class="term-dot term-dot-yellow"></span>
+            <span class="term-dot term-dot-green"></span>
+            <span class="terminal-title">CARLOS.DEV</span>
+          </div>
+          <pre class="terminal-body"><code id="terminalCode"></code></pre>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Bajar">↓</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section container">
+    <p class="section-tag reveal">01 · Sobre mí</p>
+    <div class="about-grid">
+      <div class="reveal about-full">
+        <h3 class="section-title">Dos caminos, un mismo oficio</h3>
+        <p class="section-text">
+          Soy desarrollador full stack y también desarrollador de videojuegos, gracias al Grado en
+          Diseño y Desarrollo de Videojuegos y Experiencias Interactivas y al Máster en Tecnologías Web,
+          Computación en la Nube y Aplicaciones Móviles en la Universitat de València. Me muevo igual de
+          cómodo diseñando una API REST o una sala en tiempo real con Socket.IO que programando la
+          lógica de un videojuego o una escena 3D en Unity.
+        </p>
+        <p class="section-text">
+          He investigado en el <strong>IRTIC</strong>, el Instituto de Robótica de la UV, donde desarrollé
+          una experiencia interactiva 3D para la recreación virtual de una cueva íbera y el backend de una
+          plataforma de formación digital junto al <strong>IDOCAL</strong>. Antes programé juegos serios
+          para rehabilitación logopédica en <strong>LabLENI</strong> y un videojuego móvil completo para
+          <strong>CachoCreativo</strong>.
+        </p>
+        <p class="section-text">
+          Fuera del código soy árbitro nacional de rugby. Dirijo encuentros a nivel nacional, tomando
+          decisiones en tiempo real y gestionando situaciones bajo presión.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section container">
+    <p class="section-tag reveal">02 · Skills</p>
+    <h3 class="section-title reveal">Con qué trabajo</h3>
+
+    <p class="skills-subtitle reveal">Desarrollo Web &amp; Cloud</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h4>Frontend</h4>
+        <ul>
+          <li>HTML / CSS / JavaScript / TypeScript</li>
+          <li>React Native / Expo</li>
+          <li>Angular</li>
+          <li>Android Studio</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Backend</h4>
+        <ul>
+          <li>Node.js / Socket.IO</li>
+          <li>Java / Spring Boot</li>
+          <li>Django</li>
+          <li>APIs REST</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Bases de datos</h4>
+        <ul>
+          <li>MySQL / MariaDB / PostgreSQL</li>
+          <li>SQL</li>
+          <li>MongoDB</li>
+          <li>Cassandra</li>
+        </ul>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Cloud &amp; DevOps</h4>
+        <ul>
+          <li>Docker</li>
+          <li>Kubernetes</li>
+          <li>CI/CD</li>
+          <li>Administración de sistemas y redes</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="skills-subtitle reveal skills-subtitle-game">Videojuegos &amp; 3D</p>
+    <div class="skills-grid skills-grid-compact">
+      <div class="skill-card skill-card-game reveal">
+        <h4>Motores</h4>
+        <ul>
+          <li>Unity (C#)</li>
+          <li>Unreal Engine</li>
+        </ul>
+      </div>
+      <div class="skill-card skill-card-game reveal">
+        <h4>Contenido 3D</h4>
+        <ul>
+          <li>Blender</li>
+          <li>Integración y recursos 3D</li>
+        </ul>
+      </div>
+      <div class="skill-card skill-card-game reveal">
+        <h4>Herramientas comunes</h4>
+        <ul>
+          <li>Git / GitHub</li>
+          <li>Testing (Jest, Supertest)</li>
+          <li>Metodologías ágiles</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section container">
+    <p class="section-tag reveal">03 · Proyectos</p>
+    <h3 class="section-title reveal">Cosas que he construido</h3>
+    <p class="section-text reveal">Pulsa en cualquier proyecto para ver la información completa, las capturas y el vídeo.</p>
+
+    <p class="projects-subtitle reveal">Desarrollo Web &amp; Cloud</p>
+    <div class="projects-grid-mini" id="projectsWeb"></div>
+
+    <p class="projects-subtitle reveal projects-subtitle-game">Videojuegos &amp; Experiencias Interactivas</p>
+    <div class="projects-grid-mini" id="projectsGame"></div>
+  </section>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+    <div class="project-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button class="project-modal-close" id="projectModalClose" aria-label="Cerrar">&times;</button>
+      <div class="project-modal-scroll">
+        <span class="project-badge" id="modalBadge"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="project-modal-meta" id="modalMeta"></p>
+
+        <div class="project-modal-media" id="modalMedia"></div>
+
+        <div class="project-modal-description" id="modalDescription"></div>
+
+        <div class="tags" id="modalTags"></div>
+
+        <div class="project-modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE -->
+  <div class="cmdk" id="cmdk" aria-hidden="true">
+    <div class="cmdk-backdrop" id="cmdkBackdrop"></div>
+    <div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Paleta de comandos">
+      <div class="cmdk-input-row">
+        <span class="cmdk-prompt">›</span>
+        <input type="text" id="cmdkInput" class="cmdk-input" placeholder="Buscar sección, proyecto o acción…" autocomplete="off" spellcheck="false">
+        <kbd class="cmdk-esc">esc</kbd>
+      </div>
+      <div class="cmdk-list" id="cmdkList"></div>
+      <div class="cmdk-footer">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navegar</span>
+        <span><kbd>↵</kbd> seleccionar</span>
+        <span><kbd>esc</kbd> cerrar</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACCESSIBILITY PANEL -->
+  <button class="a11y-fab" id="a11yFab" aria-label="Abrir panel de accesibilidad" aria-haspopup="dialog" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="4.5" r="1.8"/>
+      <path d="M4.5 8.5c3.2-1.1 11.8-1.1 15 0"/>
+      <path d="M12 9v5.5"/>
+      <path d="M12 14.5l-3 6"/>
+      <path d="M12 14.5l3 6"/>
+    </svg>
+  </button>
+
+  <div class="a11y-panel" id="a11yPanel" aria-hidden="true">
+    <div class="a11y-panel-header">
+      <h4>Accesibilidad</h4>
+      <button class="a11y-panel-close" id="a11yPanelClose" aria-label="Cerrar">&times;</button>
+    </div>
+    <div class="a11y-panel-body">
+      <div class="a11y-group">
+        <p class="a11y-group-label">Visión</p>
+        <div class="a11y-row">
+          <span>Tema</span>
+          <div class="a11y-segmented" id="themeSegmented">
+            <button type="button" data-theme-value="auto">Auto</button>
+            <button type="button" data-theme-value="light">Claro</button>
+            <button type="button" data-theme-value="dark">Oscuro</button>
+          </div>
+        </div>
+        <div class="a11y-row">
+          <span>Alto contraste</span>
+          <button class="a11y-switch" id="contrastToggle" role="switch" aria-checked="false" aria-label="Alto contraste"><span></span></button>
+        </div>
+      </div>
+      <div class="a11y-group">
+        <p class="a11y-group-label">Texto</p>
+        <div class="a11y-row">
+          <span>Tamaño del texto</span>
+          <div class="a11y-segmented" id="fontSizeSegmented">
+            <button type="button" data-fontsize-value="normal">A</button>
+            <button type="button" data-fontsize-value="large">A+</button>
+            <button type="button" data-fontsize-value="xlarge">A++</button>
+          </div>
+        </div>
+      </div>
+      <div class="a11y-group">
+        <p class="a11y-group-label">Movimiento</p>
+        <div class="a11y-row">
+          <span>Reducir animaciones</span>
+          <button class="a11y-switch" id="motionToggle" role="switch" aria-checked="false" aria-label="Reducir animaciones"><span></span></button>
+        </div>
+      </div>
+      <button class="a11y-reset" id="a11yReset" type="button">Restablecer valores predeterminados</button>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE / EDUCATION -->
+  <section id="experience" class="section container">
+    <p class="section-tag reveal">04 · Experiencia</p>
+    <h3 class="section-title reveal">Mi camino hasta aquí</h3>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Jun. 2026 — Sept. 2026</span>
+          <h4>Non-Doctor Researcher</h4>
+          <p class="timeline-place">IRTIC</p>
+          <p>Desarrollo de una experiencia interactiva 3D en Unity para la recreación virtual de una
+            cueva íbera: navegación, integración de elementos 3D y uso de Blender para adaptar recursos.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Ene. 2026 — Abril 2026</span>
+          <h4>Non-Doctor Researcher</h4>
+          <p class="timeline-place">IRTIC / IDOCAL</p>
+          <p>Desarrollo backend de una plataforma de formación digital sobre liderazgo y bienestar en
+            teletrabajo: API y gestión de datos para web y móvil.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Sept. 2025 — Sept. 2026</span>
+          <h4>Máster en Tecnologías Web, Computación en la Nube y Aplicaciones Móviles</h4>
+          <p class="timeline-place">Universitat de València</p>
+          <p>Desarrollo full-stack, computación en la nube y microservicios, aplicaciones móviles y
+            realidad aumentada. TFM: QuizViu.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Agos. 2024 — Oct. 2024</span>
+          <h4>Desarrollador de Videojuegos para Dispositivo Móvil</h4>
+          <p class="timeline-place">CachoCreativo</p>
+          <p>Desarrollo del videojuego móvil Body Breakout con Unity (C#): mecánicas, colisiones, UI y
+            sistema de guardado.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Oct. 2023 — Jun. 2024</span>
+          <h4>Programador de Videojuegos</h4>
+          <p class="timeline-place">LabLENI</p>
+          <p>Cuatro minijuegos de rehabilitación cognitiva (nov. 2023–feb. 2024) y, como Trabajo de Fin
+            de Grado, la interfaz de personalización de avatar Mystic Forge (feb.–jun. 2024), ambos para
+            pacientes con daño cerebral en neurorehabilitación.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Sept. 2020 — Julio 2024</span>
+          <h4>Grado en Diseño y Desarrollo de Videojuegos y Experiencias Interactivas</h4>
+          <p class="timeline-place">Florida Universitaria</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Sept. 2017 — Julio 2020</span>
+          <h4>Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)</h4>
+          <p class="timeline-place">IES Abastos</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section container contact-section">
+    <p class="section-tag reveal">05 · Contacto</p>
+    <h3 class="section-title reveal">¿Hablamos?</h3>
+    <p class="section-text reveal">
+      Estoy abierto a nuevas oportunidades, colaboraciones o simplemente charlar sobre tecnología
+      o videojuegos. Escríbeme por donde te resulte más fácil.
+    </p>
+    <div class="contact-links reveal">
+      <a class="btn btn-primary" href="mailto:carlosp2329@gmail.com">Enviar un email</a>
+      <a class="btn btn-ghost" href="https://github.com/carlosp2329" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/carlos-pérez-real-8ba549164" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn btn-ghost" href="assets/cv/CV_Carlos_Perez_Real.pdf" download>Descargar CV ↓</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Carlos Pérez Real. Hecho con HTML, CSS y JS.</span>
+    <a href="#home">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
