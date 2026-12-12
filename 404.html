@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Página no encontrada | Carlos Pérez Real</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" type="image/svg+xml" href="/Portfolio/assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/Portfolio/style.css">
+<style>
+  .notfound {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .notfound-code {
+    font-family: var(--font-mono);
+    color: var(--accent);
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 14px;
+  }
+  .notfound-title {
+    font-family: var(--font-head);
+    font-size: clamp(3rem, 10vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+  }
+  .notfound-text {
+    color: var(--text-dim);
+    max-width: 480px;
+    margin-bottom: 32px;
+  }
+</style>
+</head>
+<body>
+
+<div class="noise"></div>
+
+<div class="container notfound">
+  <p class="notfound-code">$ curl: (404) Not Found</p>
+  <h1 class="notfound-title">404<span class="accent">.</span></h1>
+  <p class="notfound-text">
+    La página que buscas no existe o se ha movido. Puede que el enlace esté roto o que el
+    proyecto que buscabas haya cambiado de sitio.
+  </p>
+  <a href="/Portfolio/" class="btn btn-primary">Volver al inicio</a>
+</div>
+
+</body>
+</html>
