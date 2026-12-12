@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="mcbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121420"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#mcbg)"/>
+
+  <!-- Cliente -->
+  <rect x="370" y="24" width="160" height="46" rx="8" fill="#17171a" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="450" y="52" text-anchor="middle" font-family="monospace" font-size="15" fill="#ededee">Cliente Web</text>
+
+  <!-- arrow cliente -> gateway -->
+  <line x1="450" y1="70" x2="450" y2="108" stroke="#3a3a42" stroke-width="2"/>
+  <polygon points="450,116 445,106 455,106" fill="#3a3a42"/>
+
+  <!-- API Gateway -->
+  <rect x="330" y="118" width="240" height="50" rx="8" fill="#17171a" stroke="#7dd3fc" stroke-width="2"/>
+  <text x="450" y="140" text-anchor="middle" font-family="monospace" font-size="15" fill="#7dd3fc" font-weight="bold">API Gateway</text>
+  <text x="450" y="158" text-anchor="middle" font-family="monospace" font-size="11" fill="#9a9aa2">JWT · Routing</text>
+
+  <!-- lines down to services -->
+  <line x1="450" y1="168" x2="450" y2="196" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="450" y1="196" x2="120" y2="196" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="450" y1="196" x2="780" y2="196" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="120" y1="196" x2="120" y2="220" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="300" y1="196" x2="300" y2="220" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="450" y1="196" x2="450" y2="220" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="600" y1="196" x2="600" y2="220" stroke="#3a3a42" stroke-width="2"/>
+  <line x1="780" y1="196" x2="780" y2="220" stroke="#3a3a42" stroke-width="2"/>
+
+  <!-- Config Server -->
+  <rect x="40" y="222" width="160" height="50" rx="8" fill="#17171a" stroke="#26262a" stroke-width="1.5"/>
+  <text x="120" y="244" text-anchor="middle" font-family="monospace" font-size="13" fill="#ededee">Config Server</text>
+  <text x="120" y="261" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">Configuración</text>
+
+  <!-- Discovery Server -->
+  <rect x="220" y="222" width="160" height="50" rx="8" fill="#17171a" stroke="#26262a" stroke-width="1.5"/>
+  <text x="300" y="244" text-anchor="middle" font-family="monospace" font-size="13" fill="#ededee">Discovery Server</text>
+  <text x="300" y="261" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">Eureka</text>
+
+  <!-- Auth Service -->
+  <rect x="400" y="222" width="100" height="50" rx="8" fill="#17171a" stroke="#26262a" stroke-width="1.5"/>
+  <text x="450" y="244" text-anchor="middle" font-family="monospace" font-size="13" fill="#ededee">Auth</text>
+  <text x="450" y="261" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">JWT</text>
+
+  <!-- Telemetria -->
+  <rect x="520" y="222" width="160" height="50" rx="8" fill="#17171a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="600" y="244" text-anchor="middle" font-family="monospace" font-size="13" fill="#ededee">Telemetría</text>
+  <text x="600" y="261" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">SSE · WebFlux</text>
+
+  <!-- extra label space -->
+  <rect x="700" y="222" width="160" height="50" rx="8" fill="#17171a" stroke="#26262a" stroke-width="1.5"/>
+  <text x="780" y="244" text-anchor="middle" font-family="monospace" font-size="13" fill="#ededee">(más servicios)</text>
+  <text x="780" y="261" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">extensible</text>
+
+  <!-- Triaje -> RabbitMQ -> Atencion -->
+  <rect x="140" y="340" width="180" height="56" rx="8" fill="#17171a" stroke="#a78bfa" stroke-width="2"/>
+  <text x="230" y="363" text-anchor="middle" font-family="monospace" font-size="14" fill="#ededee" font-weight="bold">Triaje Service</text>
+  <text x="230" y="381" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">CRUD pacientes</text>
+
+  <rect x="360" y="340" width="180" height="56" rx="8" fill="#1b1526" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="450" y="363" text-anchor="middle" font-family="monospace" font-size="13" fill="#a78bfa" font-weight="bold">RabbitMQ</text>
+  <text x="450" y="381" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">mensajería async</text>
+
+  <rect x="580" y="340" width="180" height="56" rx="8" fill="#17171a" stroke="#a78bfa" stroke-width="2"/>
+  <text x="670" y="363" text-anchor="middle" font-family="monospace" font-size="14" fill="#ededee" font-weight="bold">Atención Service</text>
+  <text x="670" y="381" text-anchor="middle" font-family="monospace" font-size="10" fill="#9a9aa2">workers leve/grave/crítico</text>
+
+  <line x1="320" y1="368" x2="360" y2="368" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="368,368 358,363 358,373" fill="#a78bfa"/>
+  <line x1="540" y1="368" x2="580" y2="368" stroke="#a78bfa" stroke-width="2"/>
+  <polygon points="588,368 578,363 578,373" fill="#a78bfa"/>
+
+  <line x1="230" y1="272" x2="230" y2="340" stroke="#3a3a42" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="670" y1="272" x2="670" y2="340" stroke="#3a3a42" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <text x="450" y="460" text-anchor="middle" font-family="monospace" font-size="12" fill="#9a9aa2">Spring Boot 3 · Spring Cloud · Docker Compose</text>
+  <text x="450" y="482" text-anchor="middle" font-family="monospace" font-size="11" fill="#5a5a62">Arquitectura de microservicios — MediCloud</text>
+</svg>
